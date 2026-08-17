@@ -1,0 +1,13 @@
+Age,Gender,Department,Experience,Education,Salary,LeftCompany
+25,Male,IT,2,Bachelors,35000,No
+30,Female,HR,5,Masters,50000,No
+35,Male,IT,8,Masters,70000,No
+28,Female,Sales,3,Bachelors,45000,Yes
+40,Male,IT,15,PhD,120000,No
+45,Female,HR,20,Masters,150000,No
+29,Male,Sales,4,Bachelors,42000,Yes
+32,Female,IT,7,Masters,65000,No
+38,Male,HR,12,PhD,95000,No
+50,Female,IT,25,Bachelors,500000,Yes
+27,Male,Sales,3,Bachelors,40000,Yes
+31,Female,IT,6,Masters,60000,No
